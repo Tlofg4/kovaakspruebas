@@ -1,0 +1,114 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-10-21 22:53:20
+
+DÍA 1
+----------------------------------------
+
+Control Tracking:
+  WhisphereRawControl Larger + Slowed
+    Subcategoría: Arm
+    Progreso: 51% (MEDIO)
+
+  Whisphere 80%
+    Subcategoría: Arm
+    Progreso: 51% (MEDIO)
+
+  Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 45% (MEDIO)
+
+  Leaptrack Goated 60% Larger
+    Subcategoría: Wrist
+    Progreso: 75% (BUENO)
+
+
+DÍA 2
+----------------------------------------
+
+Reactive Tracking:
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 62% (MEDIO)
+
+  Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 66% (MEDIO)
+
+  Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 69% (MEDIO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+
+DÍA 3
+----------------------------------------
+
+Dynamic Clicking:
+  1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+  B180 Voltaic Easy 92%
+    Subcategoría: Reading
+    Progreso: 61% (MEDIO)
+
+  Controlsphere Click Easy
+    Subcategoría: Reading
+    Progreso: 75% (BUENO)
+
+  Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+
+DÍA 4
+----------------------------------------
+
+Flick Tech:
+  Pokeball Frenzy Auto TE Wide
+    Subcategoría: Speed
+    Progreso: 101% (BUENO)
+
+  1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 86% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 77% (BUENO)
+
+  BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 77% (BUENO)
+
+
+DÍA 5
+----------------------------------------
+
+Control Tracking:
+  WhisphereRawControl Larger + Slowed
+    Subcategoría: Arm
+    Progreso: 51% (MEDIO)
+
+  Whisphere 80%
+    Subcategoría: Arm
+    Progreso: 51% (MEDIO)
+
+
+DÍA 6
+----------------------------------------
+
+Reactive Tracking:
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 62% (MEDIO)
+
+  Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 66% (MEDIO)
+
+

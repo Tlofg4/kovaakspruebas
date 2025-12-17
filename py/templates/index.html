@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrenamiento Neural</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>SISTEMA DE ENTRENAMIENTO</h1>
+            <div class="status-indicator" id="status-indicator">ESPERANDO</div>
+        </header>
+
+        <main>
+            <section class="control-panel">
+                <div class="input-group">
+                    <label for="file-select">ARCHIVO DE DATOS</label>
+                    <select id="file-select">
+                        <option value="" disabled selected>Cargando archivos...</option>
+                    </select>
+                </div>
+                <button id="start-btn" onclick="startTraining()">INICIAR ANÁLISIS</button>
+            </section>
+
+            <section class="dashboard hidden" id="dashboard">
+                <div class="global-progress-container">
+                    <div class="global-stats-header">
+                        <span class="global-label">PROGRESO GLOBAL DEL SISTEMA</span>
+                        <span class="global-value" id="global-progress-value">0%</span>
+                    </div>
+                    <div class="global-progress-bar">
+                        <div class="global-progress-fill" id="global-progress-fill"></div>
+                    </div>
+                </div>
+                <div class="stats-grid" id="stats-grid">
+                    <!-- Stats will be injected here -->
+                </div>
+            </section>
+
+            <section class="logs-section">
+                <div class="section-header">
+                    <h2>REGISTRO DE OPERACIONES</h2>
+                </div>
+                <div class="log-console" id="log-console">
+                    <div class="log-line system">> Sistema iniciado. Esperando comando...</div>
+                </div>
+            </section>
+
+            <section class="results-section hidden" id="results-section">
+                <div class="section-header">
+                    <h2>PLAN GENERADO</h2>
+                    <span class="file-path" id="plan-path"></span>
+                </div>
+                <div class="plan-viewer" id="plan-viewer">
+                    <!-- Plan content will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

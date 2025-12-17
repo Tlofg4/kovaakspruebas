@@ -1,0 +1,115 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-11-05 09:47:32
+
+DÍA 1
+----------------------------------------
+
+Control Tracking:
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 42% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 44% (MEDIO)
+
+  Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 46% (MEDIO)
+
+  Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 49% (MEDIO)
+
+
+DÍA 2
+----------------------------------------
+
+Reactive Tracking:
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 62% (MEDIO)
+
+  Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 66% (MEDIO)
+
+  Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 64% (MEDIO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+
+DÍA 3
+----------------------------------------
+
+Dynamic Clicking:
+  voxTargetSwitch Click
+    Subcategoría: Linear
+    Progreso: 51% (MEDIO)
+
+  1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 57% (MEDIO)
+
+  1w2ts Pasu Perfected Easy
+    Subcategoría: Precision
+    Progreso: 58% (MEDIO)
+
+
+DÍA 4
+----------------------------------------
+
+Flick Tech:
+  domiSwitch Easy Slower
+    Subcategoría: Evasive
+    Progreso: 65% (MEDIO)
+
+  FloatTS Angelic Easy Larger
+    Subcategoría: Stability
+    Progreso: 72% (BUENO)
+
+  tamTargetSwitch Smooth Easy
+    Subcategoría: Evasive
+    Progreso: 76% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 77% (BUENO)
+
+
+DÍA 5
+----------------------------------------
+
+Control Tracking:
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 42% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 44% (MEDIO)
+
+
+DÍA 6
+----------------------------------------
+
+Reactive Tracking:
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 62% (MEDIO)
+
+

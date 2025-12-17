@@ -1,0 +1,86 @@
+PLAN DE ENTRENAMIENTO EXPERIMENTAL
+==================================================
+Generado: 2025-12-17 16:18:32
+Los 4 ejercicios con menor progreso por categoría
+Manteniendo el orden original del CSV
+
+Control Tracking:
+========================================
+
+  WhisphereRawControl Larger + Slowed
+    Subcategoría: Arm
+    Progreso: 64% (MEDIO)
+
+  VT Controlsphere Intermediate S5 80%
+    Subcategoría: Wrist
+    Progreso: 62% (MEDIO)
+
+  Cloverrawcontrol Easy 80% Speed
+    Subcategoría: Fingertip
+    Progreso: 56% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 62% (MEDIO)
+
+
+Dynamic Clicking:
+========================================
+
+  B180 Voltaic Easy 92%
+    Subcategoría: Reading
+    Progreso: 61% (MEDIO)
+
+  Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 65% (MEDIO)
+
+  1w3ts Pasu Perfected Micro Goated Larger 80%
+    Subcategoría: Linear
+    Progreso: 68% (MEDIO)
+
+
+Reactive Tracking:
+========================================
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 74% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+  Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 86% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+
+Flick Tech:
+========================================
+
+  1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 92% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 89% (BUENO)
+
+  BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 77% (BUENO)
+
+  WaldoTS Novice
+    Subcategoría: Micro
+    Progreso: 88% (BUENO)
+
+

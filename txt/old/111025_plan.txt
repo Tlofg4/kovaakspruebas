@@ -1,0 +1,106 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-11-10 23:05:41
+
+Control Tracking:
+========================================
+
+
+  Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 49% (MEDIO)
+
+  Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 46% (MEDIO)
+
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 42% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 44% (MEDIO)
+
+
+
+
+Reactive Tracking:
+========================================
+
+  Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 69% (MEDIO)
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 74% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+
+Dynamic Clicking:
+========================================
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 57% (MEDIO)
+
+  B180 Voltaic Easy 92%
+    Subcategoría: Reading
+    Progreso: 61% (MEDIO)
+
+  1w3ts Pasu Perfected Micro Goated Larger 80%
+    Subcategoría: Linear
+    Progreso: 68% (MEDIO)
+
+  Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+
+Flick Tech:
+========================================
+
+  BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 77% (BUENO)
+
+  WaldoTS Novice
+    Subcategoría: Micro
+    Progreso: 88% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 89% (BUENO)
+
+  1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 92% (BUENO)
+
+Reactive Tracking:
+========================================
+
+  Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 69% (MEDIO)
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 74% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+

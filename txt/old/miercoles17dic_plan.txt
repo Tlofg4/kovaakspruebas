@@ -1,0 +1,84 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-12-17 15:18:34
+
+Control Tracking:
+========================================
+
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 67% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 67% (MEDIO)
+
+  Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 72% (BUENO)
+
+  Air Angelic 4 Voltaic Easy 80% (Good Version)
+    Subcategoría: Fingertip
+    Progreso: 72% (BUENO)
+
+
+Reactive Tracking:
+========================================
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 75% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 85% (BUENO)
+
+  Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 86% (BUENO)
+
+
+Dynamic Clicking:
+========================================
+
+  1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 74% (BUENO)
+
+  Controlsphere Click Easy
+    Subcategoría: Reading
+    Progreso: 80% (BUENO)
+
+  B180 Voltaic Easy 92%
+    Subcategoría: Reading
+    Progreso: 84% (BUENO)
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 85% (BUENO)
+
+
+Flick Tech:
+========================================
+
+  BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 87% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 89% (BUENO)
+
+  FloatTS Angelic Easy Larger
+    Subcategoría: Stability
+    Progreso: 93% (BUENO)
+
+  domiSwitch Easy Slower
+    Subcategoría: Evasive
+    Progreso: 94% (BUENO)
+
+

@@ -1,0 +1,122 @@
+TODOS LOS ESCENARIOS - ORDENADOS POR CATEGORIA Y PROGRESO
+============================================================
+Generado: 2025-11-07 00:09:59
+Del peor al mejor porcentaje (%)
+
+
+CONTROL TRACKING
+------------------------------------------------------------
+
+Fingertip:
+   42.0% [MEDIO   ] - Controlsphere Far, Far Larger 90%
+   56.0% [MEDIO   ] - Cloverrawcontrol Easy 80% Speed
+   72.0% [BUENO   ] - Air Angelic 4 Voltaic Easy 80% (Good Version)
+
+Blending:
+   44.0% [MEDIO   ] - PGTI Voltaic Easy 80%
+   73.0% [BUENO   ] - Whisphere Small & Slow 55%
+   74.0% [BUENO   ] - Air CELESTIAL No UFO Easy Slowed
+
+Wrist:
+   46.0% [MEDIO   ] - Controlsphere rAim Easy 90%
+   53.0% [MEDIO   ] - VT Controlsphere Intermediate S5 80%
+   92.0% [BUENO   ] - Leaptrack Goated 60% Larger
+
+Arm:
+   49.0% [MEDIO   ] - Smoothbot Invincible Goated 75%
+   64.0% [MEDIO   ] - WhisphereRawControl Larger + Slowed
+   79.0% [BUENO   ] - Whisphere 80%
+
+REACTIVE TRACKING
+------------------------------------------------------------
+
+Speed:
+   69.0% [MEDIO   ] - Flicker Plaza rAim Easy Less Blinks
+   75.0% [BUENO   ] - Polarized Hell Easy 40% Slower
+
+Control:
+   74.0% [BUENO   ] - Air Voltaic Invincible 7 Easy 80%
+   95.0% [BUENO   ] - Controlsphere OW Long Strafes 90%
+
+Reading:
+   78.0% [BUENO   ] - Air Voltaic Easy Invincible 4 80%
+   86.0% [BUENO   ] - Air Pure Intermediate Slower No UFO
+
+FLICK TECH
+------------------------------------------------------------
+
+Stability:
+   72.0% [BUENO   ] - FloatTS Angelic Easy Larger
+   77.0% [BUENO   ] - BeanTS Larger
+
+Evasive:
+   75.0% [BUENO   ] - domiSwitch Easy Slower
+   76.0% [BUENO   ] - tamTargetSwitch Smooth Easy
+
+Speed:
+   77.0% [BUENO   ] - voxTargetSwitch 2 Large
+   92.0% [BUENO   ] - 1w3ts Reload Larger
+  103.0% [BUENO   ] - Pokeball Frenzy Auto TE Wide
+
+Micro:
+   88.0% [BUENO   ] - WaldoTS Novice
+  125.0% [BUENO   ] - devTS Goated NR Static 5Bot
+
+DYNAMIC CLICKING
+------------------------------------------------------------
+
+Linear:
+   51.0% [MEDIO   ] - voxTargetSwitch Click
+   68.0% [MEDIO   ] - 1w3ts Pasu Perfected Micro Goated Larger 80%
+   95.0% [BUENO   ] - Floating Heads Timing 400% Larger
+
+Reading:
+   57.0% [MEDIO   ] - 1wall5targets_pasu slow
+   61.0% [MEDIO   ] - B180 Voltaic Easy 92%
+   75.0% [BUENO   ] - Controlsphere Click Easy
+
+Precision:
+   57.0% [MEDIO   ] - Pasu Angelic 20% Larger 80% Speed
+   58.0% [MEDIO   ] - 1w2ts Pasu Perfected Easy
+   71.0% [BUENO   ] - Popcorn MV Novice
+
+
+============================================================
+RESUMEN POR CATEGORIA
+============================================================
+Control Tracking: 42.0% - 92.0%
+Reactive Tracking: 69.0% - 95.0%
+Flick Tech: 72.0% - 125.0%
+Dynamic Clicking: 51.0% - 95.0%
+
+============================================================
+ESCENARIOS MAS CRITICOS (< 40%)
+============================================================
+
+============================================================
+LOS MEJORES 2 DE CADA CATEGORIA
+============================================================
+
+Control Tracking:
+   92.0% [BUENO   ] - Leaptrack Goated 60% Larger
+           (Wrist)
+   79.0% [BUENO   ] - Whisphere 80%
+           (Arm)
+
+Reactive Tracking:
+   95.0% [BUENO   ] - Controlsphere OW Long Strafes 90%
+           (Control)
+   86.0% [BUENO   ] - Air Pure Intermediate Slower No UFO
+           (Reading)
+
+Flick Tech:
+  125.0% [BUENO   ] - devTS Goated NR Static 5Bot
+           (Micro)
+  103.0% [BUENO   ] - Pokeball Frenzy Auto TE Wide
+           (Speed)
+
+Dynamic Clicking:
+   95.0% [BUENO   ] - Floating Heads Timing 400% Larger
+           (Linear)
+   75.0% [BUENO   ] - Controlsphere Click Easy
+           (Reading)

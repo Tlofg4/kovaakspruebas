@@ -1,0 +1,249 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-10-20 23:25:16
+
+DÍA 1 - CATEGORÍA: Control Tracking
+----------------------------------------
+ 1. Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 27% (CRÍTICO)
+
+ 2. PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 35% (CRÍTICO)
+
+ 3. Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 38% (CRÍTICO)
+
+ 4. Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 37% (CRÍTICO)
+
+ 5. Whisphere Small & Slow 55%
+    Subcategoría: Blending
+    Progreso: 60% (MEDIO)
+
+ 6. Air Angelic 4 Voltaic Easy 80% (Good Version)
+    Subcategoría: Fingertip
+    Progreso: 62% (MEDIO)
+
+ 7. Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 38% (CRÍTICO)
+
+ 8. Cloverrawcontrol Easy 80% Speed
+    Subcategoría: Fingertip
+    Progreso: 51% (MEDIO)
+
+
+DÍA 2 - CATEGORÍA: Reactive Tracking
+----------------------------------------
+ 1. Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 36% (CRÍTICO)
+
+ 2. Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 40% (CRÍTICO)
+
+ 3. Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 42% (MEDIO)
+
+ 4. Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 53% (MEDIO)
+
+ 5. Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 63% (MEDIO)
+
+ 6. Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 63% (MEDIO)
+
+ 7. Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 53% (MEDIO)
+
+ 8. Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 36% (CRÍTICO)
+
+
+DÍA 3 - CATEGORÍA: Flick Tech
+----------------------------------------
+ 1. domiSwitch Easy Slower
+    Subcategoría: Evasive
+    Progreso: 41% (MEDIO)
+
+ 2. BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 58% (MEDIO)
+
+ 3. 1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 73% (BUENO)
+
+ 4. WaldoTS Novice
+    Subcategoría: Micro
+    Progreso: 80% (BUENO)
+
+ 5. Pokeball Frenzy Auto TE Wide
+    Subcategoría: Speed
+    Progreso: 81% (BUENO)
+
+ 6. devTS Goated NR Static 5Bot
+    Subcategoría: Micro
+    Progreso: 114% (BUENO)
+
+ 7. 1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 73% (BUENO)
+
+ 8. FloatTS Angelic Easy Larger
+    Subcategoría: Stability
+    Progreso: 61% (MEDIO)
+
+
+DÍA 4 - CATEGORÍA: Dynamic Clicking
+----------------------------------------
+ 1. 1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 39% (CRÍTICO)
+
+ 2. Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 35% (CRÍTICO)
+
+ 3. Controlsphere Click Easy
+    Subcategoría: Reading
+    Progreso: 55% (MEDIO)
+
+ 4. 1w3ts Pasu Perfected Micro Goated Larger 80%
+    Subcategoría: Linear
+    Progreso: 68% (MEDIO)
+
+ 5. Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+ 6. Floating Heads Timing 400% Larger
+    Subcategoría: Linear
+    Progreso: 92% (BUENO)
+
+ 7. Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+ 8. Controlsphere Click Easy
+    Subcategoría: Reading
+    Progreso: 55% (MEDIO)
+
+
+DÍA 5 - CATEGORÍA: Control Tracking
+----------------------------------------
+ 1. PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 35% (CRÍTICO)
+
+ 2. Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 37% (CRÍTICO)
+
+ 3. Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 38% (CRÍTICO)
+
+ 4. Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 27% (CRÍTICO)
+
+ 5. Cloverrawcontrol Easy 80% Speed
+    Subcategoría: Fingertip
+    Progreso: 51% (MEDIO)
+
+ 6. Whisphere 80%
+    Subcategoría: Arm
+    Progreso: 41% (MEDIO)
+
+ 7. Air CELESTIAL No UFO Easy Slowed
+    Subcategoría: Blending
+    Progreso: 41% (MEDIO)
+
+ 8. Cloverrawcontrol Easy 80% Speed
+    Subcategoría: Fingertip
+    Progreso: 51% (MEDIO)
+
+
+DÍA 6 - CATEGORÍA: Reactive Tracking
+----------------------------------------
+ 1. Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 36% (CRÍTICO)
+
+ 2. Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 40% (CRÍTICO)
+
+ 3. Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 53% (MEDIO)
+
+ 4. Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 42% (MEDIO)
+
+ 5. Controlsphere OW Long Strafes 90%
+    Subcategoría: Control
+    Progreso: 53% (MEDIO)
+
+ 6. Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 36% (CRÍTICO)
+
+ 7. Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 42% (MEDIO)
+
+ 8. Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 42% (MEDIO)
+
+
+DÍA 7 - CATEGORÍA: Flick Tech
+----------------------------------------
+ 1. FloatTS Angelic Easy Larger
+    Subcategoría: Stability
+    Progreso: 61% (MEDIO)
+
+ 2. domiSwitch Easy Slower
+    Subcategoría: Evasive
+    Progreso: 41% (MEDIO)
+
+ 3. Pokeball Frenzy Auto TE Wide
+    Subcategoría: Speed
+    Progreso: 81% (BUENO)
+
+ 4. devTS Goated NR Static 5Bot
+    Subcategoría: Micro
+    Progreso: 114% (BUENO)
+
+ 5. WaldoTS Novice
+    Subcategoría: Micro
+    Progreso: 80% (BUENO)
+
+ 6. 1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 73% (BUENO)
+
+ 7. BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 58% (MEDIO)
+
+ 8. Pokeball Frenzy Auto TE Wide
+    Subcategoría: Speed
+    Progreso: 81% (BUENO)
+
+

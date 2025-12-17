@@ -1,0 +1,143 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO V2
+==================================================
+Generado: 2025-09-28 19:24:35
+Formato: Sin duplicados, repeticiones inteligentes
+
+DIA 1 - Reactive Tracking
+----------------------------------------
+1. Air Pure Intermediate Slower No UFO
+   Subcategoria: Reading
+   Progreso: 36% (CRITICO) - 10 repeticiones
+
+2. Polarized Hell Easy 40% Slower
+   Subcategoria: Speed
+   Progreso: 40% (CRITICO) - 10 repeticiones
+
+3. Air Voltaic Easy Invincible 4 80%
+   Subcategoria: Reading
+   Progreso: 42% (MEDIO) - 6 repeticiones
+
+4. Air Voltaic Invincible 7 Easy 80%
+   Subcategoria: Control
+   Progreso: 43% (MEDIO) - 6 repeticiones
+
+5. Controlsphere OW Long Strafes 90%
+   Subcategoria: Control
+   Progreso: 53% (MEDIO) - 6 repeticiones
+
+
+DIA 2 - Control Tracking
+----------------------------------------
+1. Controlsphere Far, Far Larger 90%
+   Subcategoria: Fingertip
+   Progreso: 27% (CRITICO) - 10 repeticiones
+
+2. PGTI Voltaic Easy 80%
+   Subcategoria: Blending
+   Progreso: 35% (CRITICO) - 10 repeticiones
+
+3. Smoothbot Invincible Goated 75%
+   Subcategoria: Arm
+   Progreso: 37% (CRITICO) - 10 repeticiones
+
+4. Whisphere 80%
+   Subcategoria: Arm
+   Progreso: 41% (MEDIO) - 6 repeticiones
+
+5. Air CELESTIAL No UFO Easy Slowed
+   Subcategoria: Blending
+   Progreso: 41% (MEDIO) - 6 repeticiones
+
+
+DIA 3 - Dynamic Clicking
+----------------------------------------
+1. Pasu Angelic 20% Larger 80% Speed
+   Subcategoria: Precision
+   Progreso: 35% (CRITICO) - 10 repeticiones
+
+2. 1wall5targets_pasu slow
+   Subcategoria: Reading
+   Progreso: 39% (CRITICO) - 10 repeticiones
+
+3. voxTargetSwitch Click
+   Subcategoria: Linear
+   Progreso: 45% (MEDIO) - 6 repeticiones
+
+4. 1w2ts Pasu Perfected Easy
+   Subcategoria: Precision
+   Progreso: 54% (MEDIO) - 6 repeticiones
+
+5. Controlsphere Click Easy
+   Subcategoria: Reading
+   Progreso: 55% (MEDIO) - 6 repeticiones
+
+
+DIA 4 - Flick Tech
+----------------------------------------
+1. domiSwitch Easy Slower
+   Subcategoria: Evasive
+   Progreso: 41% (MEDIO) - 6 repeticiones
+
+2. tamTargetSwitch Smooth Easy
+   Subcategoria: Evasive
+   Progreso: 52% (MEDIO) - 6 repeticiones
+
+3. voxTargetSwitch 2 Large
+   Subcategoria: Speed
+   Progreso: 58% (MEDIO) - 6 repeticiones
+
+4. BeanTS Larger
+   Subcategoria: Stability
+   Progreso: 58% (MEDIO) - 6 repeticiones
+
+5. FloatTS Angelic Easy Larger
+   Subcategoria: Stability
+   Progreso: 61% (MEDIO) - 6 repeticiones
+
+
+DIA 5 - Reactive Tracking (Refuerzo)
+----------------------------------------
+1. Air Pure Intermediate Slower No UFO
+   Subcategoria: Reading
+   Progreso: 36% (CRITICO) - 10 repeticiones
+
+2. Polarized Hell Easy 40% Slower
+   Subcategoria: Speed
+   Progreso: 40% (CRITICO) - 10 repeticiones
+
+3. Air Voltaic Easy Invincible 4 80%
+   Subcategoria: Reading
+   Progreso: 42% (MEDIO) - 6 repeticiones
+
+4. Air Voltaic Invincible 7 Easy 80%
+   Subcategoria: Control
+   Progreso: 43% (MEDIO) - 6 repeticiones
+
+5. Controlsphere OW Long Strafes 90%
+   Subcategoria: Control
+   Progreso: 53% (MEDIO) - 6 repeticiones
+
+
+DIA 6 - Control Tracking (Refuerzo)
+----------------------------------------
+1. Controlsphere Far, Far Larger 90%
+   Subcategoria: Fingertip
+   Progreso: 27% (CRITICO) - 10 repeticiones
+
+2. PGTI Voltaic Easy 80%
+   Subcategoria: Blending
+   Progreso: 35% (CRITICO) - 10 repeticiones
+
+3. Smoothbot Invincible Goated 75%
+   Subcategoria: Arm
+   Progreso: 37% (CRITICO) - 10 repeticiones
+
+4. Whisphere 80%
+   Subcategoria: Arm
+   Progreso: 41% (MEDIO) - 6 repeticiones
+
+5. Air CELESTIAL No UFO Easy Slowed
+   Subcategoria: Blending
+   Progreso: 41% (MEDIO) - 6 repeticiones
+
+

@@ -1,0 +1,114 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-11-06 23:59:47
+
+DÍA 1
+----------------------------------------
+
+Control Tracking:
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 42% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 44% (MEDIO)
+
+  Controlsphere rAim Easy 90%
+    Subcategoría: Wrist
+    Progreso: 46% (MEDIO)
+
+  Smoothbot Invincible Goated 75%
+    Subcategoría: Arm
+    Progreso: 49% (MEDIO)
+
+
+DÍA 2
+----------------------------------------
+
+Dynamic Clicking:
+  voxTargetSwitch Click
+    Subcategoría: Linear
+    Progreso: 51% (MEDIO)
+
+  1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 57% (MEDIO)
+
+  1w2ts Pasu Perfected Easy
+    Subcategoría: Precision
+    Progreso: 58% (MEDIO)
+
+
+DÍA 3
+----------------------------------------
+
+Reactive Tracking:
+  Flicker Plaza rAim Easy Less Blinks
+    Subcategoría: Speed
+    Progreso: 69% (MEDIO)
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 74% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+
+DÍA 4
+----------------------------------------
+
+Flick Tech:
+  FloatTS Angelic Easy Larger
+    Subcategoría: Stability
+    Progreso: 72% (BUENO)
+
+  domiSwitch Easy Slower
+    Subcategoría: Evasive
+    Progreso: 75% (BUENO)
+
+  tamTargetSwitch Smooth Easy
+    Subcategoría: Evasive
+    Progreso: 76% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 77% (BUENO)
+
+
+DÍA 5
+----------------------------------------
+
+Control Tracking:
+  Controlsphere Far, Far Larger 90%
+    Subcategoría: Fingertip
+    Progreso: 42% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 44% (MEDIO)
+
+
+DÍA 6
+----------------------------------------
+
+Dynamic Clicking:
+  voxTargetSwitch Click
+    Subcategoría: Linear
+    Progreso: 51% (MEDIO)
+
+  1wall5targets_pasu slow
+    Subcategoría: Reading
+    Progreso: 57% (MEDIO)
+
+

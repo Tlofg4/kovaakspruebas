@@ -1,0 +1,84 @@
+PLAN DE ENTRENAMIENTO PERSONALIZADO
+==================================================
+Generado: 2025-11-25 11:25:30
+
+Control Tracking:
+========================================
+
+  Cloverrawcontrol Easy 80% Speed
+    Subcategoría: Fingertip
+    Progreso: 56% (MEDIO)
+
+  VT Controlsphere Intermediate S5 80%
+    Subcategoría: Wrist
+    Progreso: 62% (MEDIO)
+
+  PGTI Voltaic Easy 80%
+    Subcategoría: Blending
+    Progreso: 62% (MEDIO)
+
+  WhisphereRawControl Larger + Slowed
+    Subcategoría: Arm
+    Progreso: 64% (MEDIO)
+
+
+Dynamic Clicking:
+========================================
+
+  B180 Voltaic Easy 92%
+    Subcategoría: Reading
+    Progreso: 61% (MEDIO)
+
+  Pasu Angelic 20% Larger 80% Speed
+    Subcategoría: Precision
+    Progreso: 65% (MEDIO)
+
+  1w3ts Pasu Perfected Micro Goated Larger 80%
+    Subcategoría: Linear
+    Progreso: 68% (MEDIO)
+
+  Popcorn MV Novice
+    Subcategoría: Precision
+    Progreso: 71% (BUENO)
+
+
+Reactive Tracking:
+========================================
+
+  Air Voltaic Invincible 7 Easy 80%
+    Subcategoría: Control
+    Progreso: 74% (BUENO)
+
+  Polarized Hell Easy 40% Slower
+    Subcategoría: Speed
+    Progreso: 75% (BUENO)
+
+  Air Voltaic Easy Invincible 4 80%
+    Subcategoría: Reading
+    Progreso: 78% (BUENO)
+
+  Air Pure Intermediate Slower No UFO
+    Subcategoría: Reading
+    Progreso: 86% (BUENO)
+
+
+Flick Tech:
+========================================
+
+  BeanTS Larger
+    Subcategoría: Stability
+    Progreso: 77% (BUENO)
+
+  WaldoTS Novice
+    Subcategoría: Micro
+    Progreso: 88% (BUENO)
+
+  voxTargetSwitch 2 Large
+    Subcategoría: Speed
+    Progreso: 89% (BUENO)
+
+  1w3ts Reload Larger
+    Subcategoría: Speed
+    Progreso: 92% (BUENO)
+
+
