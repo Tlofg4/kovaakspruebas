@@ -98,6 +98,7 @@ def guardar_plan_experimental(plan_estructurado, archivo="plan_experimental.txt"
                 f.write(f"{cat}:\n")
                 f.write("=" * 40 + "\n\n")
                 
+                # Mostrar ejercicios en orden original del CSV
                 for ejercicio in ejercicios:
                     prog = ejercicio['progreso']
                     nivel = "CRÍTICO" if prog <= 40 else "MEDIO" if prog <= 70 else "BUENO"
@@ -105,7 +106,15 @@ def guardar_plan_experimental(plan_estructurado, archivo="plan_experimental.txt"
                     f.write(f"    Subcategoría: {ejercicio['subcategoria']}\n")
                     f.write(f"    Progreso: {prog}% ({nivel})\n\n")
                 
-                f.write("\n")
+                # Agregar orden de entrenamiento recomendado (del mejor al peor)
+                ejercicios_ordenados = sorted(ejercicios, key=lambda x: x['progreso'], reverse=True)
+                f.write("  ORDEN DE ENTRENAMIENTO RECOMENDADO (Mejor → Peor):\n")
+                f.write("  " + "-" * 50 + "\n")
+                for i, ejercicio in enumerate(ejercicios_ordenados, 1):
+                    prog = ejercicio['progreso']
+                    f.write(f"  {i}. {ejercicio['escenario']} ({prog}%)\n")
+                
+                f.write("\n\n")
 
 def ejecutar_proceso_experimental(archivo_seleccionado, base_dir=None):
     """Ejecuta el proceso experimental para un archivo específico"""

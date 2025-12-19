@@ -1,6 +1,6 @@
 PLAN DE ENTRENAMIENTO EXPERIMENTAL
 ==================================================
-Generado: 2025-12-17 16:20:53
+Generado: 2025-12-18 21:38:56
 Los 4 ejercicios con menor progreso por categoría
 Manteniendo el orden original del CSV
 
@@ -23,6 +23,13 @@ Control Tracking:
     Subcategoría: Blending
     Progreso: 67% (MEDIO)
 
+  ORDEN DE ENTRENAMIENTO RECOMENDADO (Mejor → Peor):
+  --------------------------------------------------
+  1. Smoothbot Invincible Goated 75% (72%)
+  2. Air Angelic 4 Voltaic Easy 80% (Good Version) (72%)
+  3. Controlsphere Far, Far Larger 90% (67%)
+  4. PGTI Voltaic Easy 80% (67%)
+
 
 Reactive Tracking:
 ========================================
@@ -42,6 +49,13 @@ Reactive Tracking:
   Air Voltaic Easy Invincible 4 80%
     Subcategoría: Reading
     Progreso: 78% (BUENO)
+
+  ORDEN DE ENTRENAMIENTO RECOMENDADO (Mejor → Peor):
+  --------------------------------------------------
+  1. Air Pure Intermediate Slower No UFO (86%)
+  2. Polarized Hell Easy 40% Slower (85%)
+  3. Air Voltaic Easy Invincible 4 80% (78%)
+  4. Air Voltaic Invincible 7 Easy 80% (75%)
 
 
 Dynamic Clicking:
@@ -63,6 +77,13 @@ Dynamic Clicking:
     Subcategoría: Precision
     Progreso: 85% (BUENO)
 
+  ORDEN DE ENTRENAMIENTO RECOMENDADO (Mejor → Peor):
+  --------------------------------------------------
+  1. Pasu Angelic 20% Larger 80% Speed (85%)
+  2. B180 Voltaic Easy 92% (84%)
+  3. Controlsphere Click Easy (80%)
+  4. 1wall5targets_pasu slow (74%)
+
 
 Flick Tech:
 ========================================
@@ -82,5 +103,12 @@ Flick Tech:
   domiSwitch Easy Slower
     Subcategoría: Evasive
     Progreso: 94% (BUENO)
+
+  ORDEN DE ENTRENAMIENTO RECOMENDADO (Mejor → Peor):
+  --------------------------------------------------
+  1. domiSwitch Easy Slower (94%)
+  2. FloatTS Angelic Easy Larger (93%)
+  3. voxTargetSwitch 2 Large (89%)
+  4. BeanTS Larger (87%)
 
 
